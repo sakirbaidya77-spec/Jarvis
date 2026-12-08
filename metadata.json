@@ -1,0 +1,6 @@
+{
+  "name": "Jarvis AI",
+  "description": "Personal Android AI assistant with multilingual voice conversation, phone automation, WhatsApp drafting, AI photo studio, video creator, and local SQLite memory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

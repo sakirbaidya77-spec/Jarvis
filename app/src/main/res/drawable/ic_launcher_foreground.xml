@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer hexagonal reactor ring within 66dp safe zone -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#D4AF37"
+        android:strokeWidth="3.2"
+        android:pathData="M54,24 L79.98,39 L79.98,69 L54,84 L28.02,69 L28.02,39 Z" />
+    <!-- Inner golden AI core star -->
+    <path
+        android:fillColor="#F5D061"
+        android:pathData="M54,34 L59.5,48.5 L74,54 L59.5,59.5 L54,74 L48.5,59.5 L34,54 L48.5,48.5 Z" />
+    <!-- Cyan holographic accent nodes -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M54,49.5 A4.5,4.5 0 1,0 54,58.5 A4.5,4.5 0 1,0 54,49.5 Z" />
+</vector>

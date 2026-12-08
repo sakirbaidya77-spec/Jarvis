@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Jarvis AI</string>
+    <string name="accessibility_service_label">Jarvis AI Assistant Service</string>
+    <string name="accessibility_service_description">Allows Jarvis AI to open supported apps, read visible non-sensitive screen text when requested, and perform user-approved taps or text entry. Password and biometric screens are never read or bypassed.</string>
+    <string name="status_ready">Ready</string>
+    <string name="status_listening">Listening…</string>
+    <string name="status_thinking">Thinking…</string>
+    <string name="status_speaking">Speaking…</string>
+    <string name="status_automation_active">Automation Active</string>
+    <string name="stop_automation">Stop Automation</string>
+</resources>
